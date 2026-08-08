@@ -5,9 +5,6 @@ import matplotlib.pyplot as plt
 st.title("Career Progression & Retention Dashboard")
 st.write("Palo Alto Networks - HR Analytics")
 
-st.title("Career Progression & Retention Dashboard")
-st.write("Palo Alto Networks - HR Analytics")
-
 kpi_summary = pd.read_csv("Data/kpi_summary.csv")
 
 st.header("Career Path Clustering Overview")
